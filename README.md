@@ -72,7 +72,6 @@ That has pulled my work toward:
 | [`hermes`](https://github.com/prithivrajmu/hermes), [`zeus`](https://github.com/prithivrajmu/zeus) + [`maia`](https://github.com/prithivrajmu/maia) | Synthetic raw tables for insurance and pharma use cases, served through MCP, with a separate Snowflake ELT path. | Python, MCP, Snowflake SQL |
 | [`ream`](https://github.com/prithivrajmu/ream) | Local-first desktop workspace for tasks, notes, time tracking, and review, with a compact overlay and optional local AI. | Electron, TypeScript, Ollama |
 | [`openpipe`](https://github.com/prithivrajmu/openpipe) | Streaming systems playground with simulated devices, Kafka, Flink, and TimescaleDB in one local platform. | Python, Kafka, PyFlink, TimescaleDB, Docker |
-| [`pdfinvoicer`](https://github.com/prithivrajmu/pdfinvoicer) | Offline-first GST invoicing system designed around privacy, local durability, and low operating overhead. | React, TypeScript, IndexedDB, Firebase, PWA |
 | [`extract-data-from-pdf`](https://github.com/prithivrajmu/extract-data-from-pdf) | Document extraction workflow for OCR, structured fields, and reusable PDF processing pipelines. | Python, OCR, Streamlit |
 | [`city_expansion_sim`](https://github.com/prithivrajmu/city_expansion_sim) | Urban growth simulator for Chennai with spatial exploration and hybrid modeling. | React, Flask, NumPy, Leaflet |
 | [`pixel-desktop-remastered`](https://github.com/prithivrajmu/pixel-desktop-remastered) | Personal site built as a Windows 95 shell with a cleaner reading mode. | React, TypeScript, Tailwind CSS |
@@ -87,12 +86,10 @@ Private repos, not open for browsing yet. What they are:
 | `argos` | macOS menu-bar companion that watches your screen while you learn a new system and flags the numbers you should not trust. |
 | `odysseus` | ELT pipeline built natively on Snowflake Dynamic Tables, with no dbt or external orchestrator. Pairs with `zeus`. |
 | `bookr` | Property CRM joined with double-entry accounting: quotes, bookings, payments, ledgers, reports. |
-| `munday` | Mobile-first tracker for site visitors, leads, plot inventory, and bookings. |
 | `kaream-ai` | AI clinical assistant: live transcription and SOAP note generation. |
 | `inventreesync_app` | Inventory management web app: stock, purchase orders, reporting. |
 | `valai` | Front-end decision-support prototype for consultancy staffing and cover-vs-hire calls. |
 | `doc_reader` | Land registration document reader for Tamil and English. |
-| `polaris-realm`, `nalamsite` | Company and property websites. |
 
 ## Current Direction
 
