@@ -3,14 +3,14 @@
 # PRITHIV RAJ
 
 ```text
-C:\PRITHIV> whoami
-principal engineer + data architect
-
-C:\PRITHIV> focus
-data platforms + internal software + ai-enabled systems
-
-C:\PRITHIV> bias
-build the system, not just the analysis
+                      C:\PRITHIV> whoami
+                      principal engineer + data architect
+                      
+                      C:\PRITHIV> focus
+                      data platforms + internal software + ai-enabled systems
+                      
+                      C:\PRITHIV> bias
+                      build the system, not just the analysis
 ```
 
 [![Site](https://img.shields.io/badge/site-prithivraj.xyz-0f172a?style=for-the-badge)](https://prithivraj.xyz)
