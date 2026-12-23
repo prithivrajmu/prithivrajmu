@@ -19,17 +19,17 @@ build the system, not just the analysis
 
 
 ```text
-   ┌──────────────────────────────────────────┐
-   │ > reading 4,000 lines of diff...         │
-   │ > looks fine. probably.                  │
-   │ > approve? [Y/n] _                       │
-   └────────────────────┬─────────────────────┘
-                 ___│___
-(o_o)           /_______\
-       <|   |>   ┌──────────────────────────────┐
-        /   \    │ q w e r t y u i o p  [ENTER] │
-                 └──────────────────────────────┘
-        engineer, one keyboard, one screen, zero fear
+                     ┌──────────────────────────────────────────┐
+                     │ > reading 4,000 lines of diff...         │
+                     │ > looks fine. probably.                  │
+                     │ > approve? [Y/n] _                       │
+                     └────────────────────┬─────────────────────┘
+                                   ___│___
+                  (o_o)           /_______\
+                         <|   |>   ┌──────────────────────────────┐
+                          /   \    │ q w e r t y u i o p  [ENTER] │
+                                   └──────────────────────────────┘
+                          engineer, one keyboard, one screen, zero fear
 ```
 
 </div>
